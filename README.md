@@ -29,3 +29,29 @@ char firstBoard[BOARD_SIZE][BOARD_SIZE][OBJECT_NAME_SIZE];  // Current visible b
 char checkBoard[BOARD_SIZE][BOARD_SIZE];                    // Solved pairs tracking matrix
 char playerNames[USERS_AMOUNT][USER_NAME_SIZE];             // Parsed player roster
 int score[USERS_AMOUNT];                                     // Real-time scores
+💻 Tech Stack
+Language: C (C99)
+
+Concepts: Multidimensional Arrays, String Parsing (string.h), CLI Formatting & ASCII Art, Command-Line Arguments (argc, argv), Game Loop Logic, State Tracking.
+
+🚀 Getting Started
+Compilation
+Compile the source code using gcc:
+
+Bash
+gcc -Wall -Wextra -std=c99 main.c -o memory_game
+Execution
+Run the executable with the required command-line arguments:
+
+Bash
+./memory_game <n> <m> <player1#player2> <obj1> <obj2>... <pos1_a> <pos1_b>...
+Arguments Description:
+n: Board dimension (n x n).
+
+m: Number of players (up to 10).
+
+player1#player2#...: Player names separated by #.
+
+<obj1> <obj2>...: List of object names (must equal (n x n) / 2).
+
+<pos1_a> <pos1_b>...: Grid positions for each pair of objects (0 to n^2-1).
