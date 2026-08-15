@@ -30,16 +30,16 @@ char checkBoard[BOARD_SIZE][BOARD_SIZE];                    // Solved pairs trac
 char playerNames[USERS_AMOUNT][USER_NAME_SIZE];             // Parsed player roster
 int score[USERS_AMOUNT];                                     // Real-time scores
 
----
 
-##💻 Tech Stack
+
+💻 Tech Stack
 Language: C (C99)
 
 Concepts: Multidimensional Arrays, String Parsing (string.h), CLI Formatting & ASCII Art, Command-Line Arguments (argc, argv), Game Loop Logic, State Tracking.
 
----
 
-##🚀 Getting Started
+
+🚀 Getting Started
 Compilation
 Compile the source code using gcc:
 gcc -Wall -Wextra -std=c99 main.c -o memory_game
@@ -47,9 +47,9 @@ Execution
 Run the executable with the required command-line arguments:
 ./memory_game <n> <m> <player1#player2> <obj1> <obj2>... <pos1_a> <pos1_b>...
 
----
 
-##Arguments Description:
+
+Arguments Description:
 n: Board dimension (n × n).
 
 m: Number of players (up to 10).
