@@ -32,14 +32,14 @@ int score[USERS_AMOUNT];                                     // Real-time scores
 
 ---
 
-💻 Tech Stack
+##💻 Tech Stack
 Language: C (C99)
 
 Concepts: Multidimensional Arrays, String Parsing (string.h), CLI Formatting & ASCII Art, Command-Line Arguments (argc, argv), Game Loop Logic, State Tracking.
 
 ---
 
-🚀 Getting Started
+##🚀 Getting Started
 Compilation
 Compile the source code using gcc:
 gcc -Wall -Wextra -std=c99 main.c -o memory_game
@@ -49,7 +49,7 @@ Run the executable with the required command-line arguments:
 
 ---
 
-Arguments Description:
+##Arguments Description:
 n: Board dimension (n × n).
 
 m: Number of players (up to 10).
